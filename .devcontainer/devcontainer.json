@@ -1,0 +1,14 @@
+{
+  "name": "Pirikito OS Lite 2.0",
+  "image": "mcr.microsoft.com/devcontainers/base:debian",
+  "forwardPorts": [
+    6080
+  ],
+  "portsAttributes": {
+    "6080": {
+      "label": "Pirikito Desktop",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "bash setup-desktop.sh"
+}
